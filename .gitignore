@@ -1,0 +1,14 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Build & deps
+node_modules
+dist
+dist-ssr
+*.local
+
+# Private local bridge config (never commit personal Gist IDs or tokens)
+bridge/config.json
+bridge/*.tmp.json
