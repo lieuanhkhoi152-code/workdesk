@@ -100,10 +100,10 @@ export function TaskRow({
 
       {/* Main Content */}
       <div className="min-w-0 flex-1">
-        <div className="flex flex-wrap items-start justify-between gap-2">
-          <div className="flex min-w-0 flex-1 items-center gap-1.5">
+        <div className="flex flex-col gap-1.5 sm:flex-row sm:items-start sm:justify-between sm:gap-2">
+          <div className="flex min-w-0 flex-1 items-start gap-1.5">
             {task.pinned && (
-              <PushPin size={14} weight="fill" className="shrink-0 text-amber-500" />
+              <PushPin size={14} weight="fill" className="mt-0.5 shrink-0 text-amber-500" />
             )}
             <h3
               className={`text-sm font-semibold leading-snug ${
@@ -115,7 +115,7 @@ export function TaskRow({
             {task.createdBy === 'ai' && (
               <span
                 title="Được Antigravity AI tạo/sắp xếp"
-                className="inline-flex shrink-0 items-center gap-0.5 rounded bg-blue-50 px-1.5 py-0.5 text-[10px] font-semibold text-blue-700"
+                className="mt-0.5 inline-flex shrink-0 items-center gap-0.5 rounded bg-blue-50 px-1.5 py-0.5 text-[10px] font-semibold text-blue-700"
               >
                 <Sparkle size={10} weight="fill" />
                 AI
@@ -124,7 +124,7 @@ export function TaskRow({
           </div>
 
           {/* Right compact status + due pills */}
-          <div className="flex shrink-0 items-center gap-1.5">
+          <div className="flex shrink-0 flex-wrap items-center gap-1.5">
             {due && (
               <span
                 className={`inline-flex items-center rounded-md px-2 py-0.5 font-mono text-[11px] font-medium ${

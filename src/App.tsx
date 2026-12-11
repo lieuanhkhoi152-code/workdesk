@@ -1085,7 +1085,7 @@ export function App() {
         </header>
 
         {/* Main Workspace Container */}
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 pt-4 pb-28 sm:px-6 lg:pb-10 space-y-4">
+        <main className="mx-auto w-full max-w-6xl flex-1 px-4 pt-4 pb-36 sm:px-6 lg:pb-10 space-y-4">
           {nav === 'notes' ? (
             <QuickNotesView
               notes={data.notes}
